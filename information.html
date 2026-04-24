@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Information</title>
+    <link rel="stylesheet" href="information.css">
+</head>
+
+<body>
+
+    <h1>CUSTOMER INFORMATION</h1>
+
+    <div class="information">
+        <div class="user" id="userinfo">
+
+            <label>Full Name</label>
+            <input type="text" id="fullName" required>
+
+            <label>Email</label>
+            <input type="email" id="customerEmail" required>
+
+            <label>Contact Number</label>
+            <input type="tel" id="contactNumber" required>
+
+            <label>Delivery Location</label>
+            <input type="text" id="deliveryLocation" required>
+
+            <label>Date of Order</label>
+            <input type="date" id="orderDate" required>
+
+            <label>
+                Do you want to be a member?
+                <button type="button" id="membershipBtn">Memberships</button>
+            </label>
+
+            <button id="submitBtn">Submit</button>
+
+        </div>
+    </div>
+
+    <!-- THANK YOU MODAL (NON MEMBER) -->
+    <div id="thankYouModal" class="modal">
+        <div class="modal-content">
+            <p>Thank you for choosing Nero Printing Services and Trading!</p>
+            <button id="okBtn">OK</button>
+        </div>
+    </div>
+
+    <!-- MEMBERSHIP MODAL -->
+    <div id="membershipModal" class="modal">
+        <div class="modal-content membership-box">
+            <h2>Select Membership</h2>
+
+            <div class="membership-grid">
+                <div class="card gold">Gold</div>
+                <div class="card silver">Silver</div>
+                <div class="card bronze">Bronze</div>
+                <div class="card diamond">Diamond</div>
+            </div>
+
+            <button id="closeMembership">Close</button>
+        </div>
+    </div>
+
+    <!-- MEMBER ID GENERATED MODAL -->
+    <div id="memberGeneratedModal" class="modal">
+        <div class="modal-content">
+            <h2>Membership Approved</h2>
+
+            <p>This is your ID:</p>
+
+            <h1 id="generatedIdText"></h1>
+
+            <button id="continueBtn">Continue</button>
+        </div>
+    </div>
+
+    <script src="../db.js"></script>
+    <script src="information.js"></script>
+
+</body>
+
+</html>

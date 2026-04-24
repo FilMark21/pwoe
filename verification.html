@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Forgot Password</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="verification.css">
+</head>
+
+<body>
+
+
+
+    <div class="container">
+        <h2>Code Verification</h2>
+
+        <form id="codeForm">
+            <div class="input-box">
+                <input type="text" id="code" required placeholder=" ">
+                <label>Enter code</label>
+            </div>
+
+            <button type="submit">Verify Code</button>
+
+            <!-- Move message inside form and after button -->
+            <p id="message"></p>
+        </form>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+        <script>
+            (function () {
+                emailjs.init("CbDS511u4B2-XakZR");
+            })();
+        </script>
+
+        <script src="verification.js"></script>
+</body>
+
+</html>

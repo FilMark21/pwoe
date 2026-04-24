@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    padding: 70px;
+    width: 500px;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+h2 {
+    margin-bottom: 50px;
+    font-size: 50px;
+    color: #ffff;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+
+}
+
+.input-box input {
+    width: 100%;
+    padding: 15px 10px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.input-box label {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    transition: 0.3s;
+    background: transparent;
+    padding: 0 10px;
+    pointer-events: none;
+}
+
+.input-box input:focus+label,
+.input-box input:not(:placeholder-shown)+label {
+    top: -10px;
+    font-size: 15px;
+    color: #ffff;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 20px;
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}

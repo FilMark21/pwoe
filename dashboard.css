@@ -1,0 +1,368 @@
+    /* ===== RESET ===== */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* ===== BODY ===== */
+    body {
+        display: flex;
+        height: 100vh;
+        background: #f4f6f9;
+        overflow: hidden;
+    }
+
+    /* ===== SIDEBAR ===== */
+    .sidebar {
+        width: 220px;
+        background: #1f2937;
+        color: #fff;
+        padding: 20px;
+        position: fixed;
+        left: 0;
+        top: 0;
+        height: 100%;
+        z-index: 100;
+    }
+
+    .sidebar h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        font-size: 22px;
+    }
+
+    .sidebar ul {
+        list-style: none;
+    }
+
+    .sidebar ul li {
+        padding: 12px 15px;
+        margin-bottom: 10px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .sidebar ul li:hover,
+    .sidebar ul li.active {
+        background: #374151;
+    }
+
+    /* ===== MAIN ===== */
+    .main {
+        margin-left: 220px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+        background: #fff;
+        padding: 15px 25px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    /* ===== CONTENT ===== */
+    .content {
+        padding: 25px;
+        flex: 1;
+        overflow-y: auto;
+    }
+
+    .tab-content {
+        display: none;
+    }
+
+    /* ===== DASHBOARD CARDS ===== */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .card h3 {
+        font-size: 16px;
+        color: #374151;
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        font-size: 28px;
+        font-weight: bold;
+        color: #1f2937;
+    }
+
+    /* ===== CHARTS (FIXED) ===== */
+    .charts-container {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .chart-wrapper {
+        background: #fff;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        flex: 1 1 48%;
+        min-width: 320px;
+        height: 320px;
+        position: relative;
+    }
+
+    .chart-wrapper h3 {
+        text-align: center;
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .chart-wrapper canvas {
+        position: absolute;
+        top: 50px;
+        left: 0;
+        width: 100% !important;
+        height: calc(100% - 50px) !important;
+    }
+
+    /* ===== USERS ===== */
+    .search-bar {
+        margin-bottom: 20px;
+    }
+
+    .search-bar input {
+        width: 250px;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    /* ===== TABLE (NO MOVEMENT GUARANTEED) ===== */
+    table {
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: collapse;
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+        padding: 12px;
+        text-align: left;
+        vertical-align: middle;
+    }
+
+    /* LOCK COLUMN WIDTHS (Users Table - 4 Columns) */
+    #usersTable th:nth-child(1), #usersTable td:nth-child(1) { width: 25%; } /* Name */
+    #usersTable th:nth-child(2), #usersTable td:nth-child(2) { width: 30%; } /* Email */
+    #usersTable th:nth-child(3), #usersTable td:nth-child(3) { width: 20%; } /* Phone */
+    #usersTable th:nth-child(4), #usersTable td:nth-child(4) { width: 25%; } /* Actions */
+
+    /* LOCK COLUMN WIDTHS (Orders Table - 4 Columns) */
+    #ordersTable th:nth-child(1), #ordersTable td:nth-child(1) { width: 25%; } /* Customer Name */
+    #ordersTable th:nth-child(2), #ordersTable td:nth-child(2) { width: 25%; } /* Date */
+    #ordersTable th:nth-child(3), #ordersTable td:nth-child(3) { width: 25%; } /* Total */
+    #ordersTable th:nth-child(4), #ordersTable td:nth-child(4) { width: 25%; } /* Items Button */
+
+    th {
+        background: #1f2937;
+        color: #fff;
+    }
+
+    tr:nth-child(even) {
+        background: #f4f6f9;
+    }
+
+    tr:hover {
+        background: #e5e7eb;
+    }
+
+    /* ===== ACTION BUTTONS ===== */
+    .action-btn {
+        padding: 6px 12px;
+        border-radius: 6px;
+        border: none;
+        color: #fff;
+        cursor: pointer;
+        min-width: 70px;
+        height: 32px;
+        margin-right: 5px;
+    }
+
+    .action-btn:focus,
+    .action-btn:active {
+        outline: none;
+    }
+
+    .edit-btn { background: #3b82f6; }
+    .delete-btn { background: #ef4444; }
+    .transaction-btn { background: green; }
+
+    /* ===== EDIT INPUTS (ZERO SHIFT) ===== */
+    table input,
+    table select,
+    table textarea {
+        width: 100%;
+        height: 32px;
+        padding: 6px 8px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+        line-height: 1;
+        outline: none;
+    }
+
+    table input:focus,
+    table select:focus,
+    table textarea:focus {
+        border: 1px solid #ccc;
+    }
+
+    /* ===== TRANSACTION HISTORY UI ===== */
+    .transaction-section {
+        margin-top: 25px;
+        background: #fff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .transaction-section h3 {
+        margin-bottom: 15px;
+        color: #1f2937;
+    }
+
+    #transactionTable th {
+        background: #111827;
+        color: #fff;
+    }
+
+    #transactionTable tr:nth-child(even) {
+        background: #f9fafb;
+    }
+
+    /* ===== REPORTS ===== */
+    .report-card {
+        background: #4f46e5;
+        color: #fff;
+        padding: 25px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    /* ===== SETTINGS (Admin) ===== */
+.settings-container {
+    max-width: 500px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.settings-container h2 {
+    margin-bottom: 25px;
+    color: #1f2937;
+    text-align: center;
+}
+
+.settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.settings-form label {
+    font-weight: 600;
+    color: #374151;
+}
+
+.settings-form input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.settings-form input:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+.settings-form button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #3b82f6;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.settings-form button:hover {
+    background: #2563eb;
+}
+
+    /* ===== ORDERS ===== */
+    .container {
+        max-width: 1000px;
+        margin: auto;
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+        .sidebar {
+            display: none;
+        }
+        .main {
+            margin-left: 0;
+        }
+    }
+
+    /* Sidebar animation */
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .main {
+        margin-left: 0;
+        transition: margin-left 0.3s ease;
+    }
+
+    .main.shift {
+        margin-left: 220px;
+    }
+
+
+    

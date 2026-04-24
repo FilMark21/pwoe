@@ -1,0 +1,501 @@
+/* =========================
+   GLOBAL RESET & BASE STYLE
+   ========================= */
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: #333;
+}
+
+strong {
+  color: #1e90ff;
+}
+
+/* =========================
+   MAIN POS CONTAINER
+   ========================= */
+
+.pos {
+  background: #f4f4f4;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   HEADER SECTION
+   ========================= */
+
+.header {
+  background: #eaeaea;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* =========================
+   MAIN CONTENT AREA
+   ========================= */
+
+.main {
+  display: flex;
+  flex: 1;
+  padding: 20px;
+  overflow: visible;
+}
+
+/* =========================
+   CART TABLE SECTION
+   ========================= */
+
+/* Scrollable table with fixed header (5 rows visible) */
+.items {
+  flex: 3;
+  background: white;
+  padding: 10px;
+  margin-right: 10px;
+}
+
+#OrderItem {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header fixed */
+#OrderItem {
+  width: 100%;
+  table-layout: fixed; /* Rigid columns */
+  border-collapse: collapse;
+}
+
+#OrderItem th,
+#OrderItem td {
+  border: 1px solid #ccc;
+  padding: 12px 8px;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+/* Set equal 20% widths for all 5 columns */
+#OrderItem th:nth-child(1), #OrderItem td:nth-child(1) { width: 20%; }
+#OrderItem th:nth-child(2), #OrderItem td:nth-child(2) { width: 20%; }
+#OrderItem th:nth-child(3), #OrderItem td:nth-child(3) { width: 20%; }
+#OrderItem th:nth-child(4), #OrderItem td:nth-child(4) { width: 20%; }
+#OrderItem th:nth-child(5), #OrderItem td:nth-child(5) { width: 20%; cursor: pointer; color: #dc2626; font-size: 18px; }
+
+/* Scrollable container for the table (prevents movement) */
+.items {
+  height: 350px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+}
+
+#OrderItem thead {
+  position: sticky;
+  top: -1px;
+  background: #f1f5f9;
+  z-index: 10;
+}
+
+
+
+/* Optional: hover highlight for rows */
+#OrderItem tbody tr:hover {
+  background: #f9f9f9;
+}
+
+/* =========================
+   CALCULATOR SECTION
+   ========================= */
+
+.calculator {
+  width: 260px;
+  background: #1f2a40;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+#calcDisplay {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 15px;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #ffffff;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.keys button {
+  padding: 18px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.keys button:hover {
+  background: #6c63ff;
+  color: white;
+}
+
+.keys button:nth-child(1) {
+  grid-column: span 2;
+}
+
+.keys button:nth-child(2) {
+  grid-column: span 1;
+}
+
+.zero {
+  grid-column: 2 / 3;
+}
+
+/* =========================
+   TOTAL DISPLAY SECTION
+   ========================= */
+
+.totals-display {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: #ddd;
+}
+
+.total-box {
+  flex: 1;
+}
+
+.total-box input {
+  width: 100%;
+  height: 40px;
+  font-size: 18px;
+  text-align: right;
+}
+
+/* =========================
+   PRODUCT BUTTONS SECTION
+   ========================= */
+
+.products {
+  display: flex;
+  gap: 15px;
+  padding: 30px;
+  position: relative;
+  z-index: 1000;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   LOG OUT BUTTON   ========================= */
+.out-btn {
+  background: #ef4444;
+  /* Changed to red for visibility */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.out-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+.products button {
+  flex: 1; 
+  padding: 15px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 50px;
+  border: 2px solid #333;
+  cursor: pointer;
+  background: #374151; /* Dark Grey */
+  color: white;
+  transition: all 0.2s ease;
+  min-width: 150px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.products button:hover {
+  background: #e5e7eb;
+}
+
+.products button.active {
+  background: #1e90ff; /* Blue Active */
+  border-color: #fff;
+  border-width: 3px;
+  color: white;
+  box-shadow: 0 0 15px rgba(30, 144, 255, 0.5);
+}
+
+/* Removed redundant hover logic */
+
+/* =========================
+   OPTION / DETAILS SECTION
+   ========================= */
+
+.shirt-field {
+  display: none;
+  margin-bottom: 20px;
+}
+
+.details {
+  padding: 10px;
+  background: white;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.option-buttons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
+.option-buttons button {
+  padding: 9px;
+  border-radius: 20px;
+  font-size: 15px;
+  border: 2px solid #ccc;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.option-buttons button:hover {
+  border-color: #1e90ff;
+  background: #e6f0ff;
+}
+
+/* =========================
+   SUBMIT BUTTON SECTION
+   ========================= */
+
+
+
+/* =========================
+   BACK BUTTON SECTION
+   ========================= */
+
+.back {
+  padding: 10px;
+  display: flex;
+  justify-content: left;
+  margin-top: -75px;
+}
+
+.back button {
+  padding: 15px 15px;
+  font-size: 15px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.back button:hover {
+  background: #218838;
+}
+
+/* =========================
+   SERVICE, DISCOUNT, TAX BUTTONS
+   ========================= */
+
+/* =========================
+   ACTION BUTTONS (SUBMIT & TAX)
+   ========================= */
+
+.action-buttons {
+  padding: 10px 15px;
+  display: flex;
+  gap: 10px;
+  margin-left: 200px;
+  margin-top: -78px;
+  position: relative;
+  z-index: 999;
+}
+
+.action-buttons button {
+  padding: 15px 20px;
+  font-size: 15px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.action-buttons button:hover {
+  background: #218838;
+}
+
+#submitbtn {
+  background: #1e90ff;
+  /* Blue for submit to distinguish it */
+}
+
+#submitbtn:hover {
+  background: #1c86ee;
+}
+
+
+/* =========================
+   CORPORATE ITEM GRID
+   ========================= */
+
+#corporateitem .option-buttons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+
+
+/* Modal Background */
+/* ===== Background Modal Overlay ===== */
+.choicesmodal {
+  display: none;
+  /* hidden by default */
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(8px);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ===== Modal Card ===== */
+.modal-choices {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 35px 30px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: slideUp 0.4s ease;
+}
+
+/* ===== Title ===== */
+.modal-choices p {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* ===== Button Container Layout ===== */
+.modal-choices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* 2 per row */
+  gap: 15px;
+}
+
+/* Make title span full width */
+.modal-choices p {
+  grid-column: span 2;
+}
+
+/* ===== Buttons ===== */
+.modal-choices button {
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+
+/* ===== Premium Gradient Buttons ===== */
+#BronzeBtn {
+  background: linear-gradient(135deg, #cd7f32, #b87333);
+  color: white;
+}
+
+#SilverBtn {
+  background: linear-gradient(135deg, #c0c0c0, #9e9e9e);
+  color: black;
+}
+
+#GoldBtn {
+  background: linear-gradient(135deg, #ffd700, #ffb700);
+  color: black;
+}
+
+#PlatinumBtn {
+  background: linear-gradient(135deg, #e5e4e2, #cfcfcf);
+  color: black;
+}
+
+/* ===== Hover Effect ===== */
+.modal-choices button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  opacity: 0.95;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/*========RemoveCart==========*/
+.remove-btn {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/*==========COLOR=========*/
+.Bold {
+  font-weight: bold;
+}

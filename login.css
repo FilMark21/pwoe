@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    transition: background-color 0.5s;
+
+}
+
+/* Box container */
+.box {
+    background-image: url(prof.png);
+    background-position: center top;
+    background-size: 200px;
+    background-repeat: no-repeat;
+
+    padding: 50px;
+    padding-top: 200px;
+    /* space for the image */
+
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: opacity 0.5s ease;
+    opacity: 1;
+}
+
+
+h1 {
+    margin-bottom: 40px;
+}
+
+button {
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#adminBtn {
+    background-color: #007BFF;
+    color: white;
+}
+
+#guestBtn {
+    background-color: #28A745;
+    color: white;
+}
+
+#memberBtn {
+    background-color: #FFD700;
+    color: white;
+}

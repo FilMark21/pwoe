@@ -1,0 +1,5154 @@
+[
+  {
+    "ScreenPrinting": [
+      {
+        "id": "SPLOGO1C01",
+        "name": "LOGO",
+        "price": 30.00,
+        "color": "1 Color",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPLOGO1C02",
+        "name": "LOGO",
+        "price": 25.00,
+        "color": "1 Color",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPLOGO1C03",
+        "name": "LOGO",
+        "price": 20.00,
+        "color": "1 Color",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPLOGO1C04",
+        "name": "LOGO",
+        "price": 15.00,
+        "color": "1 Color",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPLOGO1C05",
+        "name": "LOGO",
+        "price": 10.00,
+        "color": "1 Color",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPLOGO1C06",
+        "name": "LOGO",
+        "price": 10.00,
+        "color": "1 Color",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPLOGO2C01",
+        "name": "LOGO",
+        "price": 35.00,
+        "color": "2 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPLOGO2C02",
+        "name": "LOGO",
+        "price": 30.00,
+        "color": "2 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPLOGO2C03",
+        "name": "LOGO",
+        "price": 25.00,
+        "color": "2 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPLOGO2C04",
+        "name": "LOGO",
+        "price": 20.00,
+        "color": "2 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPLOGO2C05",
+        "name": "LOGO",
+        "price": 15.00,
+        "color": "2 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPLOGO2C06",
+        "name": "LOGO",
+        "price": 15.00,
+        "color": "2 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPLOGO3C01",
+        "name": "LOGO",
+        "price": 40.00,
+        "color": "3 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPLOGO3C02",
+        "name": "LOGO",
+        "price": 35.00,
+        "color": "3 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPLOGO3C03",
+        "name": "LOGO",
+        "price": 30.00,
+        "color": "3 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPLOGO3C04",
+        "name": "LOGO",
+        "price": 25.00,
+        "color": "3 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPLOGO3C05",
+        "name": "LOGO",
+        "price": 20.00,
+        "color": "3 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPLOGO3C06",
+        "name": "LOGO",
+        "price": 20.00,
+        "color": "3 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPLOGO4C01",
+        "name": "LOGO",
+        "price": 45.00,
+        "color": "4 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPLOGO4C02",
+        "name": "LOGO",
+        "price": 40.00,
+        "color": "4 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPLOGO4C03",
+        "name": "LOGO",
+        "price": 35.00,
+        "color": "4 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPLOGO4C04",
+        "name": "LOGO",
+        "price": 30.00,
+        "color": "4 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPLOGO4C05",
+        "name": "LOGO",
+        "price": 25.00,
+        "color": "4 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPLOGO4C06",
+        "name": "LOGO",
+        "price": 25.00,
+        "color": "4 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPLOGO5C01",
+        "name": "LOGO",
+        "price": 50.00,
+        "color": "5 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPLOGO5C02",
+        "name": "LOGO",
+        "price": 45.00,
+        "color": "5 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPLOGO5C03",
+        "name": "LOGO",
+        "price": 40.00,
+        "color": "5 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPLOGO5C04",
+        "name": "LOGO",
+        "price": 35.00,
+        "color": "5 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPLOGO5C05",
+        "name": "LOGO",
+        "price": 30.00,
+        "color": "5 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPLOGO5C06",
+        "name": "LOGO",
+        "price": 30.00,
+        "color": "5 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPLOGOCMYKC01",
+        "name": "LOGO",
+        "price": 75.00,
+        "color": "CMYK",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPLOGOCMYKC02",
+        "name": "LOGO",
+        "price": 65.00,
+        "color": "CMYK",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPLOGOCMYKC03",
+        "name": "LOGO",
+        "price": 55.00,
+        "color": "CMYK",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPLOGOCMYKC04",
+        "name": "LOGO",
+        "price": 45.00,
+        "color": "CMYK",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPLOGOCMYKC05",
+        "name": "LOGO",
+        "price": 35.00,
+        "color": "CMYK",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPLOGOCMYKC06",
+        "name": "LOGO",
+        "price": 35.00,
+        "color": "CMYK",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA41C01",
+        "name": "A4",
+        "price": 35.00,
+        "color": "1 Color",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA41C02",
+        "name": "A4",
+        "price": 30.00,
+        "color": "1 Color",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA41C03",
+        "name": "A4",
+        "price": 25.00,
+        "color": "1 Color",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA41C04",
+        "name": "A4",
+        "price": 20.00,
+        "color": "1 Color",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA41C05",
+        "name": "A4",
+        "price": 15.00,
+        "color": "1 Color",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA41C06",
+        "name": "A4",
+        "price": 15.00,
+        "color": "1 Color",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA42C01",
+        "name": "A4",
+        "price": 40.00,
+        "color": "2 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA42C02",
+        "name": "A4",
+        "price": 35.00,
+        "color": "2 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA42C03",
+        "name": "A4",
+        "price": 30.00,
+        "color": "2 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA42C04",
+        "name": "A4",
+        "price": 25.00,
+        "color": "2 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA42C05",
+        "name": "A4",
+        "price": 20.00,
+        "color": "2 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA42C06",
+        "name": "A4",
+        "price": 20.00,
+        "color": "2 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA43C01",
+        "name": "A4",
+        "price": 45.00,
+        "color": "3 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA43C02",
+        "name": "A4",
+        "price": 40.00,
+        "color": "3 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA43C03",
+        "name": "A4",
+        "price": 35.00,
+        "color": "3 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA43C04",
+        "name": "A4",
+        "price": 30.00,
+        "color": "3 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA43C05",
+        "name": "A4",
+        "price": 25.00,
+        "color": "3 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA43C05",
+        "name": "A4",
+        "price": 25.00,
+        "color": "3 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA44C01",
+        "name": "A4",
+        "price": 50.00,
+        "color": "4 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA44C02",
+        "name": "A4",
+        "price": 45.00,
+        "color": "4 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA44C03",
+        "name": "A4",
+        "price": 40.00,
+        "color": "4 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA44C04",
+        "name": "A4",
+        "price": 35.00,
+        "color": "4 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA44C05",
+        "name": "A4",
+        "price": 30.00,
+        "color": "4 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA44C06",
+        "name": "A4",
+        "price": 30.00,
+        "color": "4 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA45C01",
+        "name": "A4",
+        "price": 55.00,
+        "color": "5 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA45C02",
+        "name": "A4",
+        "price": 50.00,
+        "color": "5 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA45C03",
+        "name": "A4",
+        "price": 45.00,
+        "color": "5 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA45C04",
+        "name": "A4",
+        "price": 40.00,
+        "color": "5 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA45C05",
+        "name": "A4",
+        "price": 35.00,
+        "color": "5 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA45C06",
+        "name": "A4",
+        "price": 35.00,
+        "color": "5 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA4CMYKC01",
+        "name": "A4",
+        "price": 150.00,
+        "color": "CMYK",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA4CMYKC02",
+        "name": "A4",
+        "price": 125.00,
+        "color": "CMYK",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA4CMYKC03",
+        "name": "A4",
+        "price": 100.00,
+        "color": "CMYK",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA4CMYKC04",
+        "name": "A4",
+        "price": 75.00,
+        "color": "CMYK",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA4CMYKC05",
+        "name": "A4",
+        "price": 50.00,
+        "color": "CMYK",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA4CMYKC06",
+        "name": "A4",
+        "price": 50.00,
+        "color": "CMYK",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA31C01",
+        "name": "A3",
+        "price": 45.00,
+        "color": "1 Color",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA31C02",
+        "name": "A3",
+        "price": 40.00,
+        "color": "1 Color",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA31C03",
+        "name": "A3",
+        "price": 35.00,
+        "color": "1 Color",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA31C04",
+        "name": "A3",
+        "price": 30.00,
+        "color": "1 Color",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA31C05",
+        "name": "A3",
+        "price": 25.00,
+        "color": "1 Color",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA31C06",
+        "name": "A3",
+        "price": 25.00,
+        "color": "1 Color",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA32C01",
+        "name": "A3",
+        "price": 50.00,
+        "color": "2 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA32C02",
+        "name": "A3",
+        "price": 45.00,
+        "color": "2 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA32C03",
+        "name": "A3",
+        "price": 40.00,
+        "color": "2 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA32C04",
+        "name": "A3",
+        "price": 35.00,
+        "color": "2 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA32C05",
+        "name": "A3",
+        "price": 30.00,
+        "color": "2 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA32C06",
+        "name": "A3",
+        "price": 30.00,
+        "color": "2 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA33C01",
+        "name": "A3",
+        "price": 55.00,
+        "color": "3 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA33C02",
+        "name": "A3",
+        "price": 50.00,
+        "color": "3 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA33C03",
+        "name": "A3",
+        "price": 45.00,
+        "color": "3 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA33C04",
+        "name": "A3",
+        "price": 40.00,
+        "color": "3 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA33C05",
+        "name": "A3",
+        "price": 35.00,
+        "color": "3 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA33C06",
+        "name": "A3",
+        "price": 35.00,
+        "color": "3 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA34C01",
+        "name": "A3",
+        "price": 60.00,
+        "color": "4 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA34C02",
+        "name": "A3",
+        "price": 55.00,
+        "color": "4 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA34C03",
+        "name": "A3",
+        "price": 50.00,
+        "color": "4 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA34C04",
+        "name": "A3",
+        "price": 45.00,
+        "color": "4 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA34C05",
+        "name": "A3",
+        "price": 40.00,
+        "color": "4 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA34C06",
+        "name": "A3",
+        "price": 40.00,
+        "color": "4 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA35C01",
+        "name": "A3",
+        "price": 65.00,
+        "color": "5 Colors",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA35C02",
+        "name": "A3",
+        "price": 60.00,
+        "color": "5 Colors",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA35C03",
+        "name": "A3",
+        "price": 55.00,
+        "color": "5 Colors",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA35C04",
+        "name": "A3",
+        "price": 50.00,
+        "color": "5 Colors",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA35C05",
+        "name": "A3",
+        "price": 45.00,
+        "color": "5 Colors",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA35C06",
+        "name": "A3",
+        "price": 45.00,
+        "color": "5 Colors",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SPA3CMYKC01",
+        "name": "A3",
+        "price": 225.00,
+        "color": "CMYK",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SPA3CMYKC02",
+        "name": "A3",
+        "price": 200.00,
+        "color": "CMYK",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SPA3CMYKC03",
+        "name": "A3",
+        "price": 175.00,
+        "color": "CMYK",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SPA3CMYKC04",
+        "name": "A3",
+        "price": 150.00,
+        "color": "CMYK",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SPA3CMYKC05",
+        "name": "A3",
+        "price": 125.00,
+        "color": "CMYK",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SPA3CMYKC06",
+        "name": "A3",
+        "price": 125.00,
+        "color": "CMYK",
+        "min": 500,
+        "max": 999999999999
+      }
+    ]
+  },
+  {
+    "CorporateItems": [
+      {
+        "id": "MUGPLAIN01",
+        "name": "MUGS",
+        "type": "Plain Mug",
+        "min": 12,
+        "max": 72,
+        "price": 120
+      },
+      {
+        "id": "MUGPLAIN02",
+        "name": "MUGS",
+        "type": "Plain Mug",
+        "min": 73,
+        "max": 324,
+        "price": 85
+      },
+      {
+        "id": "MUGPLAIN03",
+        "name": "MUGS",
+        "type": "Plain Mug",
+        "min": 325,
+        "max": 684,
+        "price": 65
+      },
+      {
+        "id": "MUGPLAIN04",
+        "name": "MUGS",
+        "type": "Plain Mug",
+        "min": 685,
+        "max": 1044,
+        "price": 55
+      },
+      {
+        "id": "MUGPLAIN05",
+        "name": "MUGS",
+        "type": "Plain Mug",
+        "min": 1045,
+        "max": 999999999999,
+        "price": 50
+      },
+      {
+        "id": "ICMUG01",
+        "name": "MUGS",
+        "price": 95.00,
+        "type": "INNER COLORED MUG",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "ICMUG02",
+        "name": "MUGS",
+        "price": 85.00,
+        "type": "INNER COLORED MUG",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "ICMUG03",
+        "name": "MUGS",
+        "price": 75.00,
+        "type": "INNER COLORED MUG",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "ICMUG04",
+        "name": "MUGS",
+        "price": 65.00,
+        "type": "INNER COLORED MUG",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "ICMUG05",
+        "name": "MUGS",
+        "price": 60.00,
+        "type": "INNER COLORED MUG",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "ICMUG06",
+        "name": "MUGS",
+        "price": 55.00,
+        "type": "INNER COLORED MUG",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "MMUG01",
+        "name": "MUGS",
+        "price": 120.00,
+        "type": "MAGIC MUG (PLAIN HANDLE)",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "MMUG02",
+        "name": "MUGS",
+        "price": 110.00,
+        "type": "MAGIC MUG (PLAIN HANDLE)",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "MMUG03",
+        "name": "MUGS",
+        "price": 95.00,
+        "type": "MAGIC MUG (PLAIN HANDLE)",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "MMUG04",
+        "name": "MUGS",
+        "price": 85.00,
+        "type": "MAGIC MUG (PLAIN HANDLE)",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "MMUG05",
+        "name": "MUGS",
+        "price": 75.00,
+        "type": "MAGIC MUG (PLAIN HANDLE)",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "MMUG06",
+        "name": "MUGS",
+        "price": 70.00,
+        "type": "MAGIC MUG (PLAIN HANDLE)",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "MMUGH01",
+        "name": "MUGS",
+        "price": 135.00,
+        "type": "MAGIC MUG (HEART HANDLE)",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "MMUGH02",
+        "name": "MUGS",
+        "price": 125.00,
+        "type": "MAGIC MUG (HEART HANDLE)",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "MMUGH03",
+        "name": "MUGS",
+        "price": 115.00,
+        "type": "MAGIC MUG (HEART HANDLE)",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "MMUGH04",
+        "name": "MUGS",
+        "price": 95.00,
+        "type": "MAGIC MUG (HEART HANDLE)",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "MMUGH05",
+        "name": "MUGS",
+        "price": 85.00,
+        "type": "MAGIC MUG (HEART HANDLE)",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "MMUGH06",
+        "name": "MUGS",
+        "price": 80.00,
+        "type": "MAGIC MUG (HEART HANDLE)",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WSSPORTJUG01",
+        "name": "MUGS",
+        "price": 120.00,
+        "type": "TRANSPARENT MUG",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WSSPORTJUG02",
+        "name": "MUGS",
+        "price": 110.00,
+        "type": "TRANSPARENT MUG",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WSSPORTJUG03",
+        "name": "MUGS",
+        "price": 95.00,
+        "type": "TRANSPARENT MUG",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WSSPORTJUG04",
+        "name": "MUGS",
+        "price": 85.00,
+        "type": "TRANSPARENT MUG",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WSSPORTJUG05",
+        "name": "MUGS",
+        "price": 75.00,
+        "type": "TRANSPARENT MUG",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WSSPORTJUG06",
+        "name": "MUGS",
+        "price": 70.00,
+        "type": "TRANSPARENT MUG",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WSSPORTJUG01",
+        "name": "MUGS",
+        "price": 130.00,
+        "type": "SILVER MUG",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WSSPORTJUG02",
+        "name": "MUGS",
+        "price": 120.00,
+        "type": "SILVER MUG",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WSSPORTJUG03",
+        "name": "MUGS",
+        "price": 110.00,
+        "type": "SILVER MUG",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WSSPORTJUG04",
+        "name": "MUGS",
+        "price": 100.00,
+        "type": "SILVER MUG",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WSSPORTJUG05",
+        "name": "MUGS",
+        "price": 90.00,
+        "type": "SILVER MUG",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WSSPORTJUG06",
+        "name": "MUGS",
+        "price": 80.00,
+        "type": "SILVER MUG",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "GMUG01",
+        "name": "MUGS",
+        "price": 130.00,
+        "type": "GOLD MUG",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "GMUG02",
+        "name": "MUGS",
+        "price": 120.00,
+        "type": "GOLD MUG",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "GMUG03",
+        "name": "MUGS",
+        "price": 110.00,
+        "type": "GOLD MUG",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "GMUG04",
+        "name": "MUGS",
+        "price": 100.00,
+        "type": "GOLD MUG",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "GMUG05",
+        "name": "MUGS",
+        "price": 90.00,
+        "type": "GOLD MUG",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "GMUG06",
+        "name": "MUGS",
+        "price": 80.00,
+        "type": "GOLD MUG",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "TOTECANVA01",
+        "name": "TOTE BAGS",
+        "price": 150.00,
+        "type": "CANVAS",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "TOTECANVA02",
+        "name": "TOTE BAGS",
+        "price": 10.00,
+        "type": "CANVAS",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "TOTECANVA03",
+        "name": "TOTE BAGS",
+        "price": 130.00,
+        "type": "CANVAS",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "TOTECANVA04",
+        "name": "TOTE BAGS",
+        "price": 120.00,
+        "type": "CANVAS",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "TOTECANVA05",
+        "name": "TOTE BAGS",
+        "price": 110.00,
+        "type": "CANVAS",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "TOTECANVA06",
+        "name": "TOTE AGS",
+        "price": 100.00,
+        "type": "CANVAS",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "TOTEKATRINA01",
+        "name": "TOTE BAGS",
+        "price": 130.00,
+        "type": "KATRINA",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "TOTEKATRINA02",
+        "name": "TOTE BAGS",
+        "price": 120.00,
+        "type": "KATRINA",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "TOTEKATRINA03",
+        "name": "TOTE BAGS",
+        "price": 110.00,
+        "type": "KATRINA",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "TOTEKATRINA04",
+        "name": "TOTE BAGS",
+        "price": 100.00,
+        "type": "KATRINA",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "TOTEKATRINA05",
+        "name": "TOTE BAGS",
+        "price": 90.00,
+        "type": "KATRINA",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "TOTEKATRINA06",
+        "name": "TOTE BAGS",
+        "price": 80.00,
+        "type": "KATRINA",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "STRINGCANVA01",
+        "name": "STRING BAGS",
+        "price": 180.00,
+        "type": "CANVAS",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "STRINGCANVA02",
+        "name": "STRING BAGS",
+        "price": 170.00,
+        "type": "CANVAS",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "STRINGCANVA03",
+        "name": "STRING BAGS",
+        "price": 150.00,
+        "type": "CANVAS",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "STRINGCANVA04",
+        "name": "STRING BAGS",
+        "price": 130.00,
+        "type": "CANVAS",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "STRINGCANVA05",
+        "name": "STRING BAGS",
+        "price": 120.00,
+        "type": "CANVAS",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "STRINGCANVA06",
+        "name": "STRING BAGS",
+        "price": 110.00,
+        "type": "CANVAS",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "STRINGKATRINA01",
+        "name": "STRING BAGS",
+        "price": 170.00,
+        "type": "KATRINA",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "STRINGKATRINA02",
+        "name": "STRING BAGS",
+        "price": 150.00,
+        "type": "KATRINA",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "STRINGKATRINA03",
+        "name": "STRING BAGS",
+        "price": 130.00,
+        "type": "KATRINA",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "STRINGKATRINA04",
+        "name": "STRING BAGS",
+        "price": 120.00,
+        "type": "KATRINA",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "STRINGKATRINA05",
+        "name": "STRING BAGS",
+        "price": 110.00,
+        "type": "KATRINA",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "STRINGKATRINA06",
+        "name": "STRING BAGS",
+        "price": 100.00,
+        "type": "KATRINA",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "KEYHLDSUB01",
+        "name": "KEY HOLDER",
+        "price": 50.00,
+        "type": "KEYHOLDER SUBLIMATION",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "KEYHLDSUB02",
+        "name": "KEY HOLDER",
+        "price": 45.00,
+        "type": "KEYHOLDER SUBLIMATION",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "KEYHLDSUB03",
+        "name": "KEY HOLDER",
+        "price": 40.00,
+        "type": "KEYHOLDER SUBLIMATION",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "KEYHLDSUB04",
+        "name": "KEY HOLDER",
+        "price": 35.00,
+        "type": "KEYHOLDER SUBLIMATION",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "KEYHLDSUB05",
+        "name": "KEY HOLDER",
+        "price": 30.00,
+        "type": "KEYHOLDER SUBLIMATION",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "KEYHLDSUB05",
+        "name": "KEY HOLDER",
+        "price": 30.00,
+        "type": "KEYHOLDER SUBLIMATION",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "KEYCHAIN01",
+        "name": "KEY HOLDER",
+        "price": 25.00,
+        "type": "KEYCHAIN",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "KEYCHAIN02",
+        "name": "KEY HOLDER",
+        "price": 20.00,
+        "type": "KEYCHAIN",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "KEYCHAIN03",
+        "name": "KEY HOLDER",
+        "price": 20.00,
+        "type": "KEYCHAIN",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "KEYCHAIN04",
+        "name": "KEY HOLDER",
+        "price": 15.00,
+        "type": "KEYCHAIN",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "KEYCHAIN05",
+        "name": "KEY HOLDER",
+        "price": 15.00,
+        "type": "KEYCHAIN",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "KEYCHAIN06",
+        "name": "KEY HOLDER",
+        "price": 15.00,
+        "type": "KEYCHAIN",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "MAGREFCIR01",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 50.00,
+        "type": "CIRCLE",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "MAGREFCIR02",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 45.00,
+        "type": "CIRCLE",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "MAGREFCIR03",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 40.00,
+        "type": "CIRCLE",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "MAGREFCIR04",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 35.00,
+        "type": "CIRCLE",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "MAGREFCIR05",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 30.00,
+        "type": "CIRCLE",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "MAGREFCIR06",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 30.00,
+        "type": "CIRCLE",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "MAGREFCARD01",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 75.00,
+        "type": "CARD",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "MAGREFCARD02",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 70.00,
+        "type": "CARD",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "MAGREFCARD03",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 65.00,
+        "type": "CARD",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "MAGREFCARD04",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 60.00,
+        "type": "CARD",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "MAGREFCARD05",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 55.00,
+        "type": "CARD",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "MAGREFCARD06",
+        "name": "MAGNETIC REF SUBLIMATION",
+        "price": 50.00,
+        "type": "CARD",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "ECOBAGS01",
+        "name": "ECO BAGS",
+        "price": 50.00,
+        "type": "SMALL3X10X12",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "ECOBAGS02",
+        "name": "ECO BAGS",
+        "price": 45.00,
+        "type": "SMALL3X10X12",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "ECOBAGS03",
+        "name": "ECO BAGS",
+        "price": 40.00,
+        "type": "SMALL3X10X12",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "ECOBAGS04",
+        "name": "ECO BAGS",
+        "price": 35.00,
+        "type": "SMALL3X10X12",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "ECOBAGS05",
+        "name": "ECO BAGS",
+        "price": 30.00,
+        "type": "SMALL3X10X12",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "ECOBAGS06",
+        "name": "ECO BAGS",
+        "price": 25.00,
+        "type": "SMALL3X10X12",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "ECOBAGM01",
+        "name": "ECO BAGS",
+        "price": 60.00,
+        "type": "MEDIUM3X13X15",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "ECOBAGM02",
+        "name": "ECO BAGS",
+        "price": 55.00,
+        "type": "MEDIUM3X13X15",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "ECOBAGM03",
+        "name": "ECO BAGS",
+        "price": 50.00,
+        "type": "MEDIUM3X13X15",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "ECOBAGM04",
+        "name": "ECO BAGS",
+        "price": 45.00,
+        "type": "MEDIUM3X13X15",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "ECOBAGM05",
+        "name": "ECO BAGS",
+        "price": 40.00,
+        "type": "MEDIUM3X13X15",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "ECOBAGM06",
+        "name": "ECO BAGS",
+        "price": 35.00,
+        "type": "MEDIUM3X13X15",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "ECOBAGL01",
+        "name": "ECO BAGS",
+        "price": 75.00,
+        "type": "LARGE3X14X17",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "ECOBAGL02",
+        "name": "ECO BAGS",
+        "price": 70.00,
+        "type": "LARGE3X14X17",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "ECOBAGL03",
+        "name": "ECO BAGS",
+        "price": 65.00,
+        "type": "LARGE3X14X17",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "ECOBAGL04",
+        "name": "ECO BAGS",
+        "price": 60.00,
+        "type": "LARGE3X14X17",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "ECOBAGL05",
+        "name": "ECO BAGS",
+        "price": 55.00,
+        "type": "LARGE3X14X17",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "ECOBAGL06",
+        "name": "ECO BAGS",
+        "price": 50.00,
+        "type": "LARGE3X14X17",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "ECOBAGDYECUTS01",
+        "name": "ECO BAGS",
+        "price": 50.00,
+        "type": "DYECUTSMALL10X13",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "ECOBAGDYECUTS02",
+        "name": "ECO BAGS",
+        "price": 40.00,
+        "type": "DYECUTSMALL10X13",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "ECOBAGDYECUTS03",
+        "name": "ECO BAGS",
+        "price": 35.00,
+        "type": "DYECUTSMALL10X13",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "ECOBAGDYECUTS04",
+        "name": "ECO BAGS",
+        "price": 30.00,
+        "type": "DYECUTSMALL10X13",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "ECOBAGDYECUTS05",
+        "name": "ECO BAGS",
+        "price": 25.00,
+        "type": "DYECUTSMALL10X13",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "ECOBAGDYECUTS06",
+        "name": "ECO BAGS",
+        "price": 20.00,
+        "type": "DYECUTSMALL10X13",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "ECOBAGDYECUTM01",
+        "name": "ECO BAGS",
+        "price": 60.00,
+        "type": "DYECUTMEDIUM12X15",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "ECOBAGDYECUTM02",
+        "name": "ECO BAGS",
+        "price": 50.00,
+        "type": "DYECUTMEDIUM12X15",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "ECOBAGDYECUTM03",
+        "name": "ECO BAGS",
+        "price": 45.00,
+        "type": "DYECUTMEDIUM12X15",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "ECOBAGDYECUTM04",
+        "name": "ECO BAGS",
+        "price": 40.00,
+        "type": "DYECUTMEDIUM12X15",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "ECOBAGDYECUTM05",
+        "name": "ECO BAGS",
+        "price": 35.00,
+        "type": "DYECUTMEDIUM12X15",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "ECOBAGDYECUTM06",
+        "name": "ECO BAGS",
+        "price": 30.00,
+        "type": "DYECUTMEDIUM12X15",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "ECOBAGDYECUTL01",
+        "name": "ECO BAGS",
+        "price": 80.00,
+        "type": "DYECUTLARGE14X18",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "ECOBAGDYECUTL02",
+        "name": "ECO BAGS",
+        "price": 70.00,
+        "type": "DYECUTLARGE14X18",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "ECOBAGDYECUTL03",
+        "name": "ECO BAGS",
+        "price": 65.00,
+        "type": "DYECUTLARGE14X18",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "ECOBAGDYECUTL04",
+        "name": "ECO BAGS",
+        "price": 60.00,
+        "type": "DYECUTLARGE14X18",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "ECOBAGDYECUTL05",
+        "name": "ECO BAGS",
+        "price": 55.00,
+        "type": "DYECUTLARGE14X18",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "ECOBAGDYECUTL06",
+        "name": "ECO BAGS",
+        "price": 50.00,
+        "type": "DYECUTLARGE14X18",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "TUMBLER01",
+        "name": "TUMBLER",
+        "price": 80.00,
+        "type": "TUMBLER",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "TUMBLER02",
+        "name": "TUMBLER",
+        "price": 75.00,
+        "type": "TUMBLER",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "TUMBLER03",
+        "name": "TUMBLER",
+        "price": 70.00,
+        "type": "TUMBLER",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "TUMBLER04",
+        "name": "TUMBLER",
+        "price": 60.00,
+        "type": "TUMBLER",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "TUMBLER05",
+        "name": "TUMBLER",
+        "price": 60.00,
+        "type": "TUMBLER",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "KIDDIETUMBLER01",
+        "name": "TUMBLER",
+        "price": 75.00,
+        "type": "KIDDIETUMBLER",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "KIDDIETUMBLER02",
+        "name": "TUMBLER",
+        "price": 70.00,
+        "type": "KIDDIETUMBLER",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "KIDDIETUMBLER03",
+        "name": "TUMBLER",
+        "price": 65.00,
+        "type": "KIDDIETUMBLER",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "KIDDIETUMBLER04",
+        "name": "TUMBLER",
+        "price": 55.00,
+        "type": "KIDDIETUMBLER",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "KIDDIETUMBLER05",
+        "name": "TUMBLER",
+        "price": 55.00,
+        "type": "KIDDIETUMBLER",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "KIDDIESTARBUCKS01",
+        "name": "TUMBLER",
+        "price": 110.00,
+        "type": "KIDDIESTARBUCKS",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "KIDDIESTARBUCKS02",
+        "name": "TUMBLER",
+        "price": 100.00,
+        "type": "KIDDIESTARBUCKS",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "KIDDIESTARBUCKS03",
+        "name": "TUMBLER",
+        "price": 90.00,
+        "type": "KIDDIESTARBUCKS",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "KIDDIESTARBUCKS04",
+        "name": "TUMBLER",
+        "price": 70.00,
+        "type": "KIDDIESTARBUCKS",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "KIDDIESTARBUCKS05",
+        "name": "TUMBLER",
+        "price": 70.00,
+        "type": "KIDDIESTARBUCKS",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "STARBUCKS01",
+        "name": "TUMBLER",
+        "price": 120.00,
+        "type": "STARBUCKS",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "STARBUCKS02",
+        "name": "TUMBLER",
+        "price": 110.00,
+        "type": "STARBUCKS",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "STARBUCKS03",
+        "name": "TUMBLER",
+        "price": 100.00,
+        "type": "STARBUCKS",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "STARBUCKS04",
+        "name": "TUMBLER",
+        "price": 80.00,
+        "type": "STARBUCKS",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "STARBUCKS05",
+        "name": "TUMBLER",
+        "price": 80.00,
+        "type": "STARBUCKS",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "PVID01",
+        "name": "PVCID",
+        "price": 50.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "PVID02",
+        "name": "PVCID",
+        "price": 40.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "PVID03",
+        "name": "PVCID",
+        "price": 35.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "PVID04",
+        "name": "PVCID",
+        "price": 30.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "PVID05",
+        "name": "PVCID",
+        "price": 25.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "PVID06",
+        "name": "PVCID",
+        "price": 20.00,
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "BUTPIN01",
+        "name": "BUTTON PIN",
+        "price": 30.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "BUTPIN02",
+        "name": "BUTTON PIN",
+        "price": 25.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "BUTPIN03",
+        "name": "BUTTON PIN",
+        "price": 20.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "BUTPIN04",
+        "name": "BUTTON PIN",
+        "price": 15.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "BUTPIN05",
+        "name": "BUTTON PIN",
+        "price": 10.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "MOUSEPAD01",
+        "name": "MOUSE PAD",
+        "price": 95.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "MOUSEPAD02",
+        "name": "MOUSE PAD",
+        "price": 90.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "MOUSEPAD03",
+        "name": "MOUSE PAD",
+        "price": 85.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "MOUSEPAD04",
+        "name": "MOUSE PAD",
+        "price": 80.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "MOUSEPAD05",
+        "name": "MOUSE PAD",
+        "price": 75.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FOLDINGFAN01",
+        "name": "FOLDINGFAN",
+        "price": 65.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FOLDINGFAN02",
+        "name": "FOLDINGFAN",
+        "price": 50.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FOLDINGFAN03",
+        "name": "FOLDINGFAN",
+        "price": 45.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FOLDINGFAN04",
+        "name": "FOLDINGFAN",
+        "price": 40.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FOLDINGFAN05",
+        "name": "FOLDINGFAN",
+        "price": 35.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "BUTOPEN01",
+        "name": "BUTTONBOTTLEOPENER",
+        "price": 60.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "BUTOPEN02",
+        "name": "BUTTONBOTTLEOPENER",
+        "price": 55.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "BUTOPEN03",
+        "name": "BUTTONBOTTLEOPENER",
+        "price": 50.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "BUTOPEN04",
+        "name": "BUTTONBOTTLEOPENER",
+        "price": 45.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "BUTOPEN05",
+        "name": "BUTTONBOTTLEOPENER",
+        "price": 40.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "KEYBUTOPEN01",
+        "name": "KEY HOLDERButtonPins",
+        "price": 100.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "KEYBUTOPEN02",
+        "name": "KEY HOLDERButtonPins",
+        "price": 80.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "KEYBUTOPEN03",
+        "name": "KEY HOLDERButtonPins",
+        "price": 70.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "KEYBUTOPEN04",
+        "name": "KEY HOLDERButtonPins",
+        "price": 60.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "KEYBUTOPEN05",
+        "name": "KEY HOLDERButtonPins",
+        "price": 50.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "KEYBUTOPEN06",
+        "name": "KEY HOLDERButtonPins",
+        "price": 40.00,
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "LAN1INC01",
+        "name": "LANYARD",
+        "price": 80.00,
+        "size": "1inch",
+        "type": "SideRelease",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "LAN1INC02",
+        "name": "LANYARD",
+        "price": 70.00,
+        "size": "1inch",
+        "type": "SideRelease",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "LAN1INC03",
+        "name": "LANYARD",
+        "price": 60.00,
+        "size": "1inch",
+        "type": "SideRelease",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "LAN1INC04",
+        "name": "LANYARD",
+        "price": 50.00,
+        "size": "1inch",
+        "type": "SideRelease",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "LAN1INC05",
+        "name": "LANYARD",
+        "price": 40.00,
+        "size": "1inch",
+        "type": "SideRelease",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "LAN1INC06",
+        "name": "LANYARD",
+        "price": 35.00,
+        "size": "1inch",
+        "type": "SideRelease",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "LAN1INCNOS01",
+        "name": "LANYARD",
+        "price": 70.00,
+        "size": "1inch",
+        "type": "No SideRelease",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "LAN1INCNOS02",
+        "name": "LANYARD",
+        "price": 60.00,
+        "size": "1inch",
+        "type": "No SideRelease",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "LAN1INCNOS03",
+        "name": "LANYARD",
+        "price": 50.00,
+        "size": "1inch",
+        "type": "No SideRelease",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "LAN1INCNOS04",
+        "name": "LANYARD",
+        "price": 40.00,
+        "size": "1inch",
+        "type": "No SideRelease",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "LAN1INCNOS05",
+        "name": "LANYARD",
+        "price": 30.00,
+        "size": "1inch",
+        "type": "No SideRelease",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "LAN1INCNOS06",
+        "name": "LANYARD",
+        "price": 25.00,
+        "size": "1inch",
+        "type": "No SideRelease",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "LAN34INC01",
+        "name": "LANYARD",
+        "price": 70.00,
+        "size": "3/4inch",
+        "type": "SideRelease",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "LAN34INC02",
+        "name": "LANYARD",
+        "price": 60.00,
+        "size": "3/4inch",
+        "type": "SideRelease",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "LAN34INC03",
+        "name": "LANYARD",
+        "price": 50.00,
+        "size": "3/4inch",
+        "type": "SideRelease",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "LAN34INC04",
+        "name": "LANYARD",
+        "price": 40.00,
+        "size": "3/4inch",
+        "type": "SideRelease",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "LAN34INC05",
+        "name": "LANYARD",
+        "price": 30.00,
+        "size": "3/4inch",
+        "type": "SideRelease",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "LAN34INC06",
+        "name": "LANYARD",
+        "price": 25.00,
+        "size": "3/4inch",
+        "type": "SideRelease",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "LAN34INCNOS01",
+        "name": "LANYARD",
+        "price": 60.00,
+        "size": "3/4inch",
+        "type": "No SideRelease",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "LAN34INCNOS02",
+        "name": "LANYARD",
+        "price": 50.00,
+        "size": "3/4inch",
+        "type": "No SideRelease",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "LAN34INCNOS03",
+        "name": "LANYARD",
+        "price": 40.00,
+        "size": "3/4inch",
+        "type": "No SideRelease",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "LAN34INCNOS04",
+        "name": "LANYARD",
+        "price": 30.00,
+        "size": "3/4inch",
+        "type": "No SideRelease",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "LAN34INCNOS05",
+        "name": "LANYARD",
+        "price": 20.00,
+        "size": "3/4inch",
+        "type": "No SideRelease",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "LAN34INCNOS06",
+        "name": "LANYARD",
+        "price": 15.00,
+        "size": "3/4inch",
+        "type": "No SideRelease",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "JHUMBRELLA01",
+        "name": "UMBRELLA",
+        "price": 200.00,
+        "type": "J HANDLE",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "JHUMBRELLA02",
+        "name": "UMBRELLA",
+        "price": 180.00,
+        "type": "J HANDLE",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "JHUMBRELLA03",
+        "name": "UMBRELLA",
+        "price": 170.00,
+        "type": "J HANDLE",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "JHUMBRELLA04",
+        "name": "UMBRELLA",
+        "price": 150.00,
+        "type": "J HANDLE",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "JHUMBRELLA05",
+        "name": "UMBRELLA",
+        "price": 140.00,
+        "type": "J HANDLE",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "JHUMBRELLA06",
+        "name": "UMBRELLA",
+        "price": 130.00,
+        "type": "J HANDLE",
+        "min": 500,
+        "max": 999
+      },
+      {
+        "id": "JHUMBRELLA07",
+        "name": "UMBRELLA",
+        "price": 120.00,
+        "type": "J HANDLE",
+        "min": 1000,
+        "max": 999999999999
+      },
+      {
+        "id": "GOLDHUMBRELLA01",
+        "name": "UMBRELLA",
+        "price": 300.00,
+        "type": "GOLF HANDLE",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "GOLDHUMBRELLA02",
+        "name": "UMBRELLA",
+        "price": 280.00,
+        "type": "GOLF HANDLE",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "GOLDHUMBRELLA03",
+        "name": "UMBRELLA",
+        "price": 270.00,
+        "type": "GOLF HANDLE",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "GOLDHUMBRELLA04",
+        "name": "UMBRELLA",
+        "price": 250.00,
+        "type": "GOLF HANDLE",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "GOLDHUMBRELLA05",
+        "name": "UMBRELLA",
+        "price": 240.00,
+        "type": "GOLF HANDLE",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "GOLDHUMBRELLA06",
+        "name": "UMBRELLA",
+        "price": 230.00,
+        "type": "GOLF HANDLE",
+        "min": 500,
+        "max": 999
+      },
+      {
+        "id": "GOLDHUMBRELLA07",
+        "name": "UMBRELLA",
+        "price": 220.00,
+        "type": "GOLF HANDLE",
+        "min": 1000,
+        "max": 999999999999
+      },
+      {
+        "id": "FOLDHUMBRELLA01",
+        "name": "UMBRELLA",
+        "price": 275.00,
+        "type": "FOLDING",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FOLDHUMBRELLA02",
+        "name": "UMBRELLA",
+        "price": 255.00,
+        "type": "FOLDING",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FOLDHUMBRELLA03",
+        "name": "UMBRELLA",
+        "price": 245.00,
+        "type": "FOLDING",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FOLDHUMBRELLA04",
+        "name": "UMBRELLA",
+        "price": 225.00,
+        "type": "FOLDING",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FOLDHUMBRELLA05",
+        "name": "UMBRELLA",
+        "price": 215.00,
+        "type": "FOLDING",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FOLDHUMBRELLA06",
+        "name": "UMBRELLA",
+        "price": 205.00,
+        "type": "FOLDING",
+        "min": 500,
+        "max": 999
+      },
+      {
+        "id": "FOLDHUMBRELLA07",
+        "name": "UMBRELLA",
+        "price": 195.00,
+        "type": "FOLDING",
+        "min": 1000,
+        "max": 999999999999
+      },
+      {
+        "id": "SID01",
+        "name": "SILICONIDPROTECTOR",
+        "price": 20.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SID02",
+        "name": "SILICONIDPROTECTOR",
+        "price": 20.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SID03",
+        "name": "SILICONIDPROTECTOR",
+        "price": 15.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SID04",
+        "name": "SILICONIDPROTECTOR",
+        "price": 15.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SID05",
+        "name": "SILICONIDPROTECTOR",
+        "price": 15.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "RR01",
+        "name": "RETRACTABLEREEL",
+        "price": 110.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "RR02",
+        "name": "RETRACTABLEREEL",
+        "price": 100.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "RR03",
+        "name": "RETRACTABLEREEL",
+        "price": 90.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "RR04",
+        "name": "RETRACTABLEREEL",
+        "price": 80.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "RR05",
+        "name": "RETRACTABLEREEL",
+        "price": 70.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "IB01",
+        "name": "INSERT BALLPEN",
+        "price": 40.00,
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "IB02",
+        "name": "INSERT BALLPEN",
+        "price": 35.00,
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "IB03",
+        "name": "INSERT BALLPEN",
+        "price": 30.00,
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "IB04",
+        "name": "INSERT BALLPEN",
+        "price": 25.00,
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "IB05",
+        "name": "INSERT BALLPEN",
+        "price": 20.00,
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "IB06",
+        "name": "INSERT BALLPEN",
+        "price": 15.00,
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "CSLVSHIRT12-1601",
+        "name": "COMBISLEEVESHIRT",
+        "price": 160.00,
+        "size": "12-16",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "CSLVSHIRT12-1602",
+        "name": "COMBISLEEVESHIRT",
+        "price": 150.00,
+        "size": "12-16",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "CSLVSHIRT12-1603",
+        "name": "COMBISLEEVESHIRT",
+        "price": 140.00,
+        "size": "12-16",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "CSLVSHIRT12-1604",
+        "name": "COMBISLEEVESHIRT",
+        "price": 130.00,
+        "size": "12-16",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "CSLVSHIRT12-1605",
+        "name": "COMBISLEEVESHIRT",
+        "price": 120.00,
+        "size": "12-16",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "CSLVSHIRT18-L01",
+        "name": "COMBISLEEVESHIRT",
+        "price": 180.00,
+        "size": "18-L",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "CSLVSHIRT18-L02",
+        "name": "COMBISLEEVESHIRT",
+        "price": 170.00,
+        "size": "18-L",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "CSLVSHIRT18-L03",
+        "name": "COMBISLEEVESHIRT",
+        "price": 160.00,
+        "size": "18-L",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "CSLVSHIRT18-L04",
+        "name": "COMBISLEEVESHIRT",
+        "price": 150.00,
+        "size": "18-L",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "CSLVSHIRT18-L05",
+        "name": "COMBISLEEVESHIRT",
+        "price": 140.00,
+        "size": "18-L",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "CSLVSHIRTXL-2XL01",
+        "name": "COMBISLEEVESHIRT",
+        "price": 210.00,
+        "size": "XL-2XL",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "CSLVSHIRTXL-2XL02",
+        "name": "COMBISLEEVESHIRT",
+        "price": 200.00,
+        "size": "XL-2XL",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "CSLVSHIRTXL-2XL03",
+        "name": "COMBISLEEVESHIRT",
+        "price": 190.00,
+        "size": "XL-2XL",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "CSLVSHIRTXL-2XL04",
+        "name": "COMBISLEEVESHIRT",
+        "price": 180.00,
+        "size": "XL-2XL",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "CSLVSHIRTXL-2XL05",
+        "name": "COMBISLEEVESHIRT",
+        "price": 170.00,
+        "size": "XL-2XL",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "CSLVSHIRT3XL-4XL01",
+        "name": "COMBISLEEVESHIRT",
+        "price": 220.00,
+        "size": "3XL-4XL",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "CSLVSHIRT3XL-4XL02",
+        "name": "COMBISLEEVESHIRT",
+        "price": 210.00,
+        "size": "3XL-4XL",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "CSLVSHIRT3XL-4XL03",
+        "name": "COMBISLEEVESHIRT",
+        "price": 200.00,
+        "size": "3XL-4XL",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "CSLVSHIRT3XL-4XL04",
+        "name": "COMBISLEEVESHIRT",
+        "price": 190.00,
+        "size": "3XL-4XL",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "CSLVSHIRT3XL-4XL05",
+        "name": "COMBISLEEVESHIRT",
+        "price": 180.00,
+        "size": "3XL-4XL",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "RAGLANSHIRT12-1601",
+        "name": "RAGLANSHIRT",
+        "price": 180.00,
+        "size": "12-16",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "RAGLANSHIRT12-1602",
+        "name": "RAGLANSHIRT",
+        "price": 170.00,
+        "size": "12-16",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "RAGLANSHIRT12-1603",
+        "name": "RAGLANSHIRT",
+        "price": 160.00,
+        "size": "12-16",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "RAGLANSHIRT12-1604",
+        "name": "RAGLANSHIRT",
+        "price": 150.00,
+        "size": "12-16",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "RAGLANSHIRT12-1605",
+        "name": "RAGLANSHIRT",
+        "price": 140.00,
+        "size": "12-16",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "RAGLANSHIRT18-L01",
+        "name": "RAGLANSHIRT",
+        "price": 200.00,
+        "size": "18-L",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "RAGLANSHIRT18-L02",
+        "name": "RAGLANSHIRT",
+        "price": 190.00,
+        "size": "18-L",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "RAGLANSHIRT18-L03",
+        "name": "RAGLANSHIRT",
+        "price": 180.00,
+        "size": "18-L",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "RAGLANSHIRT18-L04",
+        "name": "RAGLANSHIRT",
+        "price": 170.00,
+        "size": "18-L",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "RAGLANSHIRT18-L05",
+        "name": "RAGLANSHIRT",
+        "price": 160.00,
+        "size": "18-L",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "RAGLANSHIRTXL-2XL01",
+        "name": "RAGLANSHIRT",
+        "price": 230.00,
+        "size": "XL-2XL",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "RAGLANSHIRTXL-2XL02",
+        "name": "RAGLANSHIRT",
+        "price": 220.00,
+        "size": "XL-2XL",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "RAGLANSHIRTXL-2XL03",
+        "name": "RAGLANSHIRT",
+        "price": 210.00,
+        "size": "XL-2XL",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "RAGLANSHIRTXL-2XL04",
+        "name": "RAGLANSHIRT",
+        "price": 200.00,
+        "size": "XL-2XL",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "RAGLANSHIRTXL-2XL05",
+        "name": "RAGLANSHIRT",
+        "price": 190.00,
+        "size": "XL-2XL",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "RAGLANSHIRT3XL-4XL01",
+        "name": "RAGLANSHIRT",
+        "price": 250.00,
+        "size": "3XL-4XL",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "RAGLANSHIRT3XL-4XL02",
+        "name": "RAGLANSHIRT",
+        "price": 240.00,
+        "size": "3XL-4XL",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "RAGLANSHIRT3XL-4XL03",
+        "name": "RAGLANSHIRT",
+        "price": 230.00,
+        "size": "3XL-4XL",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "RAGLANSHIRT3XL-4XL04",
+        "name": "RAGLANSHIRT",
+        "price": 220.00,
+        "size": "3XL-4XL",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "RAGLANSHIRT3XL-4XL05",
+        "name": "RAGLANSHIRT",
+        "price": 210.00,
+        "size": "3XL-4XL",
+        "min": 250,
+        "max": 499
+      }
+    ]
+  },
+  {
+    "DigitalPrinting": [
+      {
+        "id": "SUBLOGO01",
+        "name": "SUBLIMATION",
+        "price": 55.00,
+        "size": "LOGO",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUBLOGO02",
+        "name": "SUBLIMATION",
+        "price": 45.00,
+        "size": "LOGO",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUBLOGO03",
+        "name": "SUBLIMATION",
+        "price": 35.00,
+        "size": "LOGO",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUBLOGO04",
+        "name": "SUBLIMATION",
+        "price": 25.00,
+        "size": "LOGO",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUBLOGO05",
+        "name": "SUBLIMATION",
+        "price": 20.00,
+        "size": "LOGO",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUBLOGO06",
+        "name": "SUBLIMATION",
+        "price": 15.00,
+        "size": "LOGO",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SUBA401",
+        "name": "SUBLIMATION",
+        "price": 65.00,
+        "size": "A4",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUBA402",
+        "name": "SUBLIMATION",
+        "price": 55.00,
+        "size": "A4",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUBA403",
+        "name": "SUBLIMATION",
+        "price": 45.00,
+        "size": "A4",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUBA404",
+        "name": "SUBLIMATION",
+        "price": 35.00,
+        "size": "A4",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUBA405",
+        "name": "SUBLIMATION",
+        "price": 25.00,
+        "size": "A4",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUBA406",
+        "name": "SUBLIMATION",
+        "price": 20.00,
+        "size": "A4",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SUBA301",
+        "name": "SUBLIMATION",
+        "price": 75.00,
+        "size": "A3",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUBA302",
+        "name": "SUBLIMATION",
+        "price": 65.00,
+        "size": "A3",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUBA303",
+        "name": "SUBLIMATION",
+        "price": 55.00,
+        "size": "A3",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUBA304",
+        "name": "SUBLIMATION",
+        "price": 45.00,
+        "size": "A3",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUBA305",
+        "name": "SUBLIMATION",
+        "price": 35.00,
+        "size": "A3",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUBA306",
+        "name": "SUBLIMATION",
+        "price": 25.00,
+        "size": "A3",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SUB15x2401",
+        "name": "SUBLIMATION",
+        "price": 100.00,
+        "size": "15x24",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUB15x2402",
+        "name": "SUBLIMATION",
+        "price": 75.00,
+        "size": "15x24",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUB15x2403",
+        "name": "SUBLIMATION",
+        "price": 65.00,
+        "size": "15x24",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUB15x2404",
+        "name": "SUBLIMATION",
+        "price": 55.00,
+        "size": "15x24",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUB15x2405",
+        "name": "SUBLIMATION",
+        "price": 45.00,
+        "size": "15x24",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUB15x2406",
+        "name": "SUBLIMATION",
+        "price": 35.00,
+        "size": "15x24",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SUB11x3601",
+        "name": "SUBLIMATION",
+        "price": 120.00,
+        "size": "11x36",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUB11x3602",
+        "name": "SUBLIMATION",
+        "price": 100.00,
+        "size": "11x36",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUB11x3603",
+        "name": "SUBLIMATION",
+        "price": 75.00,
+        "size": "11x36",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUB11x3604",
+        "name": "SUBLIMATION",
+        "price": 65.00,
+        "size": "11x36",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUB11x3605",
+        "name": "SUBLIMATION",
+        "price": 55.00,
+        "size": "11x36",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUB11x3606",
+        "name": "SUBLIMATION",
+        "price": 45.00,
+        "size": "11x36",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "SUB24x3601",
+        "name": "SUBLIMATION",
+        "price": 140.00,
+        "size": "24x36",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUB24x3602",
+        "name": "SUBLIMATION",
+        "price": 120.00,
+        "size": "24x36",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUB24x3603",
+        "name": "SUBLIMATION",
+        "price": 100.00,
+        "size": "24x36",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUB24x3604",
+        "name": "SUBLIMATION",
+        "price": 75.00,
+        "size": "24x36",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUB24x3605",
+        "name": "SUBLIMATION",
+        "price": 65.00,
+        "size": "24x36",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUB24x3606",
+        "name": "SUBLIMATION",
+        "price": 55.00,
+        "size": "24x36",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "DTLOGO01",
+        "name": "DarkTransfer",
+        "price": 35.00,
+        "size": "LOGO",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTLOGO02",
+        "name": "DarkTransfer",
+        "price": 30.00,
+        "size": "LOGO",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTLOGO03",
+        "name": "DarkTransfer",
+        "price": 25.00,
+        "size": "LOGO",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTLOGO04",
+        "name": "DarkTransfer",
+        "price": 20.00,
+        "size": "LOGO",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTLOGO05",
+        "name": "DarkTransfer",
+        "price": 10.00,
+        "size": "LOGO",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTA401",
+        "name": "DarkTransfer",
+        "price": 75.00,
+        "size": "A4",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTA402",
+        "name": "DarkTransfer",
+        "price": 65.00,
+        "size": "A4",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTA403",
+        "name": "DarkTransfer",
+        "price": 60.00,
+        "size": "A4",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTA404",
+        "name": "DarkTransfer",
+        "price": 55.00,
+        "size": "A4",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTA405",
+        "name": "DarkTransfer",
+        "price": 50.00,
+        "size": "A4",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUBFMASK01",
+        "name": "SUBLIMATION",
+        "price": 40.00,
+        "size": "FaceMask",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUBFMASK02",
+        "name": "SUBLIMATION",
+        "price": 35.00,
+        "size": "FaceMask",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUBFMASK03",
+        "name": "SUBLIMATION",
+        "price": 30.00,
+        "size": "FaceMask",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUBFMASK04",
+        "name": "SUBLIMATION",
+        "price": 25.00,
+        "size": "FaceMask",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUBFMASK05",
+        "name": "SUBLIMATION",
+        "price": 20.00,
+        "size": "FaceMask",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "SUBFMASKSP01",
+        "name": "SUBLIMATION",
+        "price": 85.00,
+        "size": "Special",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "SUBFMASKSP02",
+        "name": "SUBLIMATION",
+        "price": 75.00,
+        "size": "Special",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "SUBFMASKSP03",
+        "name": "SUBLIMATION",
+        "price": 70.00,
+        "size": "Special",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "SUBFMASKSP04",
+        "name": "SUBLIMATION",
+        "price": 65.00,
+        "size": "Special",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "SUBFMASKSP05",
+        "name": "SUBLIMATION",
+        "price": 60.00,
+        "size": "Special",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTFLOGO01",
+        "name": "DirectToFilm",
+        "price": 65.00,
+        "size": "LOGO",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTFLOGO02",
+        "name": "DirectToFilm",
+        "price": 45.00,
+        "size": "LOGO",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTFLOGO03",
+        "name": "DirectToFilm",
+        "price": 35.00,
+        "size": "LOGO",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTFLOGO04",
+        "name": "DirectToFilm",
+        "price": 30.00,
+        "size": "LOGO",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTFLOGO05",
+        "name": "DirectToFilm",
+        "price": 25.00,
+        "size": "LOGO",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTFLOGO06",
+        "name": "DirectToFilm",
+        "price": 20.00,
+        "size": "LOGO",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "DTFA401",
+        "name": "DirectToFilm",
+        "price": 100.00,
+        "size": "A4",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTFA402",
+        "name": "DirectToFilm",
+        "price": 80.00,
+        "size": "A4",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTFA403",
+        "name": "DirectToFilm",
+        "price": 60.00,
+        "size": "A4",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTFA404",
+        "name": "DirectToFilm",
+        "price": 55.00,
+        "size": "A4",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTFA405",
+        "name": "DirectToFilm",
+        "price": 50.00,
+        "size": "A4",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTFA406",
+        "name": "DirectToFilm",
+        "price": 45.00,
+        "size": "A4",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "DTFA301",
+        "name": "DirectToFilm",
+        "price": 150.00,
+        "size": "A3",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTFA302",
+        "name": "DirectToFilm",
+        "price": 100.00,
+        "size": "A3",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTFA303",
+        "name": "DirectToFilm",
+        "price": 75.00,
+        "size": "A3",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTFA304",
+        "name": "DirectToFilm",
+        "price": 70.00,
+        "size": "A3",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTFA305",
+        "name": "DirectToFilm",
+        "price": 65.00,
+        "size": "A3",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTFA306",
+        "name": "DirectToFilm",
+        "price": 60.00,
+        "size": "A3",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "DTF15x2401",
+        "name": "DirectToFilm",
+        "price": 200.00,
+        "size": "15x24",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTF15x2402",
+        "name": "DirectToFilm",
+        "price": 150.00,
+        "size": "15x24",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTF15x2403",
+        "name": "DirectToFilm",
+        "price": 150.00,
+        "size": "15x24",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTF15x2404",
+        "name": "DirectToFilm",
+        "price": 150.00,
+        "size": "15x24",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTF15x2405",
+        "name": "DirectToFilm",
+        "price": 150.00,
+        "size": "15x24",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTF15x2406",
+        "name": "DirectToFilm",
+        "price": 150.00,
+        "size": "15x24",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "DTF11x3601",
+        "name": "DirectToFilm",
+        "price": 250.00,
+        "size": "11x36",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTF11x3602",
+        "name": "DirectToFilm",
+        "price": 160.00,
+        "size": "11x36",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTF11x3603",
+        "name": "DirectToFilm",
+        "price": 160.00,
+        "size": "11x36",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTF11x3604",
+        "name": "DirectToFilm",
+        "price": 160.00,
+        "size": "11x36",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTF11x3605",
+        "name": "DirectToFilm",
+        "price": 160.00,
+        "size": "11x36",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTF11x3606",
+        "name": "DirectToFilm",
+        "price": 160.00,
+        "size": "11x36",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "DTF22x3601",
+        "name": "DirectToFilm",
+        "price": 320.00,
+        "size": "22x36",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "DTF22x3602",
+        "name": "DirectToFilm",
+        "price": 280.00,
+        "size": "22x36",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "DTF22x3603",
+        "name": "DirectToFilm",
+        "price": 230.00,
+        "size": "22x36",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "DTF22x3604",
+        "name": "DirectToFilm",
+        "price": 210.00,
+        "size": "22x36",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "DTF22x3605",
+        "name": "DirectToFilm",
+        "price": 210.00,
+        "size": "22x36",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "DTF22x3606",
+        "name": "DirectToFilm",
+        "price": 210.00,
+        "size": "22x36",
+        "min": 500,
+        "max": 999999999999
+      }
+    ]
+  },
+  {
+    "Shirt": [
+      {
+        "id": "WHTESHRTRNECK01",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "WHITE",
+        "type": "RoundNeckShirt",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTESHRTRNECK02",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "WHITE",
+        "type": "RoundNeckShirt",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTESHRTRNECK03",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "WHITE",
+        "type": "RoundNeckShirt",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTESHRTRNECK04",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "WHITE",
+        "type": "RoundNeckShirt",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTESHRTRNECK05",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "WHITE",
+        "type": "RoundNeckShirt",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTESHRTRNECK06",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "WHITE",
+        "type": "RoundNeckShirt",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WHTESHRTVNECK01",
+        "name": "Items-Shirt",
+        "price": 140.00,
+        "color": "WHITE",
+        "type": "VNeckShirt",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTESHRTVNECK02",
+        "name": "Items-Shirt",
+        "price": 140.00,
+        "color": "WHITE",
+        "type": "VNeckShirt",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTESHRTVNECK03",
+        "name": "Items-Shirt",
+        "price": 140.00,
+        "color": "WHITE",
+        "type": "VNeckShirt",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTESHRTVNECK04",
+        "name": "Items-Shirt",
+        "price": 140.00,
+        "color": "WHITE",
+        "type": "VNeckShirt",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTESHRTVNECK05",
+        "name": "Items-Shirt",
+        "price": 140.00,
+        "color": "WHITE",
+        "type": "VNeckShirt",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTESHRTVNECK06",
+        "name": "Items-Shirt",
+        "price": 140.00,
+        "color": "WHITE",
+        "type": "VNeckShirt",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WHTESHRTLONGSLEV01",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "WHITE",
+        "type": "LongSleeveShirt",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTESHRTLONGSLEV02",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "WHITE",
+        "type": "LongSleeveShirt",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTESHRTLONGSLEV03",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "WHITE",
+        "type": "LongSleeveShirt",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTESHRTLONGSLEV04",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "WHITE",
+        "type": "LongSleeveShirt",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTESHRTLONGSLEV05",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "WHITE",
+        "type": "LongSleeveShirt",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTESHRTLONGSLEV06",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "WHITE",
+        "type": "LongSleeveShirt",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WHTESHRTPOLOGRANSLER01",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "PoloShirtGransler",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTESHRTPOLOGRANSLER02",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "PoloShirtGransler",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTESHRTPOLOGRANSLER03",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "PoloShirtGransler",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTESHRTPOLOGRANSLER04",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "PoloShirtGransler",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTESHRTPOLOGRANSLER05",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "PoloShirtGransler",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTESHRTPOLOLINE01",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "WHITE",
+        "type": "PoloShirtLine",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTESHRTPOLOLINE02",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "WHITE",
+        "type": "PoloShirtLine",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTESHRTPOLOLINE03",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "WHITE",
+        "type": "PoloShirtLine",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTESHRTPOLOLINE04",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "WHITE",
+        "type": "PoloShirtLine",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTESHRTPOLOLINE05",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "WHITE",
+        "type": "PoloShirtLine",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTESHRTPOLOLINE06",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "WHITE",
+        "type": "PoloShirtLine",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WHTESHRTDRIFIT01",
+        "name": "Items-Shirt",
+        "price": 110.00,
+        "color": "WHITE",
+        "type": "DriFitRNeck",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTESHRTDRIFIT02",
+        "name": "Items-Shirt",
+        "price": 110.00,
+        "color": "WHITE",
+        "type": "DriFitRNeck",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTESHRTDRIFIT03",
+        "name": "Items-Shirt",
+        "price": 110.00,
+        "color": "WHITE",
+        "type": "DriFitRNeck",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTESHRTDRIFIT04",
+        "name": "Items-Shirt",
+        "price": 110.00,
+        "color": "WHITE",
+        "type": "DriFitRNeck",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTESHRTDRIFIT05",
+        "name": "Items-Shirt",
+        "price": 110.00,
+        "color": "WHITE",
+        "type": "DriFitRNeck",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTESHRTDRIFIT06",
+        "name": "Items-Shirt",
+        "price": 110.00,
+        "color": "WHITE",
+        "type": "DriFitRNeck",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WHTEDRIFITPOLO01",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "DriFitPolo",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTEDRIFITPOLO02",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "DriFitPolo",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTEDRIFITPOLO03",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "DriFitPolo",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTEDRIFITPOLO04",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "DriFitPolo",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTEDRIFITPOLO05",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "DriFitPolo",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTEDRIFITPOLO06",
+        "name": "Items-Shirt",
+        "price": 200.00,
+        "color": "WHITE",
+        "type": "DriFitPolo",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "WHTESHRTACTIVDRY01",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "WHITE",
+        "type": "ActivDri",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "WHTESHRTACTIVDRY02",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "WHITE",
+        "type": "ActivDri",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "WHTESHRTACTIVDRYO03",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "WHITE",
+        "type": "ActivDri",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "WHTESHRTACTIVDRY04",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "WHITE",
+        "type": "ActivDri",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "WHTESHRTACTIVDRY05",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "WHITE",
+        "type": "ActivDri",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "WHTESHRTACTIVDRY06",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "WHITE",
+        "type": "ActivDri",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORSHRTRNECK01",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "COLORED",
+        "type": "RoundNeckShirt",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTRNECK02",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "COLORED",
+        "type": "RoundNeckShirt",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTRNECK03",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "COLORED",
+        "type": "RoundNeckShirt",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTRNECK04",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "COLORED",
+        "type": "RoundNeckShirt",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTRNECK05",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "COLORED",
+        "type": "RoundNeckShirt",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTRNECK06",
+        "name": "Items-Shirt",
+        "price": 150.00,
+        "color": "COLORED",
+        "type": "RoundNeckShirt",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORSHRTVNECK01",
+        "name": "Items-Shirt",
+        "price": 160.00,
+        "color": "COLORED",
+        "type": "VNeckShirt",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTVNECK02",
+        "name": "Items-Shirt",
+        "price": 160.00,
+        "color": "COLORED",
+        "type": "VNeckShirt",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTVNECK03",
+        "name": "Items-Shirt",
+        "price": 160.00,
+        "color": "COLORED",
+        "type": "VNeckShirt",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTVNECK04",
+        "name": "Items-Shirt",
+        "price": 160.00,
+        "color": "COLORED",
+        "type": "VNeckShirt",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTVNECK05",
+        "name": "Items-Shirt",
+        "price": 160.00,
+        "color": "COLORED",
+        "type": "VNeckShirt",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTVNECK06",
+        "name": "Items-Shirt",
+        "price": 160.00,
+        "color": "COLORED",
+        "type": "VNeckShirt",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORSHRTLONGSLEV01",
+        "name": "Items-Shirt",
+        "price": 180.00,
+        "color": "COLORED",
+        "type": "LongSleeveShirt",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTLONGSLEV02",
+        "name": "Items-Shirt",
+        "price": 180.00,
+        "color": "COLORED",
+        "type": "LongSleeveShirt",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTLONGSLEV03",
+        "name": "Items-Shirt",
+        "price": 180.00,
+        "color": "COLORED",
+        "type": "LongSleeveShirt",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTLONGSLEV04",
+        "name": "Items-Shirt",
+        "price": 180.00,
+        "color": "COLORED",
+        "type": "LongSleeveShirt",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTLONGSLEV05",
+        "name": "Items-Shirt",
+        "price": 180.00,
+        "color": "COLORED",
+        "type": "LongSleeveShirt",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTLONGSLEV06",
+        "name": "Items-Shirt",
+        "price": 180.00,
+        "color": "COLORED",
+        "type": "LongSleeveShirt",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORSHRTPOLOGRANSLER01",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "PoloShirtGransler",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTPOLOGRANSLER02",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "PoloShirtGransler",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTPOLOGRANSLER03",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "PoloShirtGransler",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTPOLOGRANSLER04",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "PoloShirtGransler",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTPOLOGRANSLER05",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "PoloShirtGransler",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTPOLOLINE01",
+        "name": "Items-Shirt",
+        "price": 275.00,
+        "color": "COLORED",
+        "type": "PoloShirtLine",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTPOLOLINE02",
+        "name": "Items-Shirt",
+        "price": 275.00,
+        "color": "COLORED",
+        "type": "PoloShirtLine",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTPOLOLINE03",
+        "name": "Items-Shirt",
+        "price": 275.00,
+        "color": "COLORED",
+        "type": "PoloShirtLine",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTPOLOLINE04",
+        "name": "Items-Shirt",
+        "price": 275.00,
+        "color": "COLORED",
+        "type": "PoloShirtLine",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTPOLOLINE05",
+        "name": "Items-Shirt",
+        "price": 275.00,
+        "color": "COLORED",
+        "type": "PoloShirtLine",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTPOLOLINE06",
+        "name": "Items-Shirt",
+        "price": 275.00,
+        "color": "COLORED",
+        "type": "PoloShirtLine",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORSHRTDRIFIT01",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "COLORED",
+        "type": "DriFitRNeck",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTDRIFIT02",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "COLORED",
+        "type": "DriFitRNeck",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTDRIFIT03",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "COLORED",
+        "type": "DriFitRNeck",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTDRIFIT04",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "COLORED",
+        "type": "DriFitRNeck",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTDRIFIT05",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "COLORED",
+        "type": "DriFitRNeck",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTDRIFIT06",
+        "name": "Items-Shirt",
+        "price": 120.00,
+        "color": "COLORED",
+        "type": "DriFitRNeck",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORDRIFITPOLO01",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "DriFitPolo",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORDRIFITPOLO02",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "DriFitPolo",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORDRIFITPOLO03",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "DriFitPolo",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORDRIFITPOLO04",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "DriFitPolo",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORDRIFITPOLO05",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "DriFitPolo",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORDRIFITPOLO06",
+        "name": "Items-Shirt",
+        "price": 250.00,
+        "color": "COLORED",
+        "type": "DriFitPolo",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORSHRTACTIVDRY01",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTACTIVDRY02",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTACTIVDRY03",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTACTIVDRY04",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTACTIVDRY05",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTACTIVDRY06",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "COLORSHRTACTIVDRY01",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "COLORSHRTACTIVDRY02",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "COLORSHRTACTIVDRY03",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "COLORSHRTACTIVDRY04",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "COLORSHRTACTIVDRY05",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "COLORSHRTACTIVDRY06",
+        "name": "Items-Shirt",
+        "price": 130.00,
+        "color": "COLORED",
+        "type": "ActivDri",
+        "min": 500,
+        "max": 999999999999
+      }
+    ]
+  },
+  {
+    "FullSublimation": [
+      {
+        "id": "FULLSUBSLEEV01",
+        "name": "Full Sublimation",
+        "price": 300.00,
+        "type": "Sleeveless",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBSLEEV02",
+        "name": "Full Sublimation",
+        "price": 300.00,
+        "type": "Sleeveless",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBSLEEV03",
+        "name": "Full Sublimation",
+        "price": 300.00,
+        "type": "Sleeveless",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBSLEEV04",
+        "name": "Full Sublimation",
+        "price": 280.00,
+        "type": "Sleeveless",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBSLEEV05",
+        "name": "Full Sublimation",
+        "price": 280.00,
+        "type": "Sleeveless",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBSLEEV06",
+        "name": "Full Sublimation",
+        "price": 250.00,
+        "type": "Sleeveless",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBSHRT01",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "TShirt",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBSHRT02",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "TShirt",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBSHRT03",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "TShirt",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBSHRT04",
+        "name": "Full Sublimation",
+        "price": 330.00,
+        "type": "TShirt",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBSHRT05",
+        "name": "Full Sublimation",
+        "price": 330.00,
+        "type": "TShirt",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBSHRT06",
+        "name": "Full Sublimation",
+        "price": 300.00,
+        "type": "TShirt",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBLONG01",
+        "name": "Full Sublimation",
+        "price": 480.00,
+        "type": "LongSleeve",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBLONG02",
+        "name": "Full Sublimation",
+        "price": 450.00,
+        "type": "LongSleeve",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBLONG03",
+        "name": "Full Sublimation",
+        "price": 430.00,
+        "type": "LongSleeve",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBLONG04",
+        "name": "Full Sublimation",
+        "price": 400.00,
+        "type": "LongSleeve",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBLONG05",
+        "name": "Full Sublimation",
+        "price": 380.00,
+        "type": "LongSleeve",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBLONG06",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "LongSleeve",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBPOLOZ01",
+        "name": "Full Sublimation",
+        "price": 400.00,
+        "type": "PoloShirtZipper",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBPOLOZ02",
+        "name": "Full Sublimation",
+        "price": 380.00,
+        "type": "PoloShirtZipper",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBPOLOZ03",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "PoloShirtZipper",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBPOLOZ04",
+        "name": "Full Sublimation",
+        "price": 330.00,
+        "type": "PoloShirtZipper",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBPOLOZ05",
+        "name": "Full Sublimation",
+        "price": 300.00,
+        "type": "PoloShirtZipper",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBPOLOZ06",
+        "name": "Full Sublimation",
+        "price": 280.00,
+        "type": "PoloShirtZipper",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBPOLOB01",
+        "name": "Full Sublimation",
+        "price": 430.00,
+        "type": "PoloShirtButton",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBPOLOB02",
+        "name": "Full Sublimation",
+        "price": 400.00,
+        "type": "PoloShirtButton",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBPOLOB03",
+        "name": "Full Sublimation",
+        "price": 380.00,
+        "type": "PoloShirtButton",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBPOLOB04",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "PoloShirtButton",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBPOLOB05",
+        "name": "Full Sublimation",
+        "price": 320.00,
+        "type": "PoloShirtButton",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBPOLOB06",
+        "name": "Full Sublimation",
+        "price": 300.00,
+        "type": "PoloShirtButton",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBJERSEYSET01",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "Short",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBJERSEYSET02",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "Short",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBJERSEYSET03",
+        "name": "Full Sublimation",
+        "price": 350.00,
+        "type": "Short",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBJERSEYSET04",
+        "name": "Full Sublimation",
+        "price": 330.00,
+        "type": "Short",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBJERSEYSET05",
+        "name": "Full Sublimation",
+        "price": 330.00,
+        "type": "Short",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBJERSEYSET06",
+        "name": "Full Sublimation",
+        "price": 300.00,
+        "type": "Short",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBHODPLAIN01",
+        "name": "Full Sublimation",
+        "price": 530.00,
+        "type": "HoodiePlain",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBHODPLAIN02",
+        "name": "Full Sublimation",
+        "price": 500.00,
+        "type": "HoodiePlain",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBHODPLAIN03",
+        "name": "Full Sublimation",
+        "price": 500.00,
+        "type": "HoodiePlain",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBHODPLAIN04",
+        "name": "Full Sublimation",
+        "price": 480.00,
+        "type": "HoodiePlain",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBHODPLAIN05",
+        "name": "Full Sublimation",
+        "price": 480.00,
+        "type": "HoodiePlain",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBHODPLAIN06",
+        "name": "Full Sublimation",
+        "price": 450.00,
+        "type": "HoodiePlain",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBHODZIP01",
+        "name": "Full Sublimation",
+        "price": 580.00,
+        "type": "HoodieZipper",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBHODZIP02",
+        "name": "Full Sublimation",
+        "price": 550.00,
+        "type": "HoodieZipper",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBHODZIP03",
+        "name": "Full Sublimation",
+        "price": 550.00,
+        "type": "HoodieZipper",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBHODZIP04",
+        "name": "Full Sublimation",
+        "price": 530.00,
+        "type": "HoodieZipper",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBHODZIP05",
+        "name": "Full Sublimation",
+        "price": 530.00,
+        "type": "HoodieZipper",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBHODZIP06",
+        "name": "Full Sublimation",
+        "price": 500.00,
+        "type": "HoodieZipper",
+        "min": 500,
+        "max": 999999999999
+      },
+      {
+        "id": "FULLSUBJERSEYSETUJ01",
+        "name": "Full Sublimation",
+        "price": 680.00,
+        "type": "UnixJacket",
+        "min": 12,
+        "max": 29
+      },
+      {
+        "id": "FULLSUBJERSEYSETUJ02",
+        "name": "Full Sublimation",
+        "price": 650.00,
+        "type": "UnixJacket",
+        "min": 30,
+        "max": 59
+      },
+      {
+        "id": "FULLSUBJERSEYSETUJ03",
+        "name": "Full Sublimation",
+        "price": 650.00,
+        "type": "UnixJacket",
+        "min": 60,
+        "max": 99
+      },
+      {
+        "id": "FULLSUBJERSEYSETUJ04",
+        "name": "Full Sublimation",
+        "price": 600.00,
+        "type": "UnixJacket",
+        "min": 100,
+        "max": 249
+      },
+      {
+        "id": "FULLSUBJERSEYSETUJ05",
+        "name": "Full Sublimation",
+        "price": 600.00,
+        "type": "UnixJacket",
+        "min": 250,
+        "max": 499
+      },
+      {
+        "id": "FULLSUBJERSEYSETUJ06",
+        "name": "Full Sublimation",
+        "price": 550.00,
+        "type": "UnixJacket",
+        "min": 500,
+        "max": 999999999999
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    height: 100vh;
+    /* Removed the newly generated background manually and restored original placeholder */
+    background-color: #f0f2f5; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login container */
+.login-container {
+    background: #fff;
+    padding: 30px;
+    width: 320px;
+    border-radius: 10px;
+    border: 6px solid #111827; /* Big dark border */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input box */
+.input-box {
+    position: relative;
+    margin-bottom: 25px; /* spacing between fields */
+}
+
+/* Input */
+.input-box input {
+    width: 100%;
+    padding: 14px 10px; /* adjust padding as needed */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Label */
+.input-box label {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 14px;
+    pointer-events: none;
+    transition: 0.3s ease;
+    background: #fff;
+    padding: 0 5px;
+}
+
+/* Floating label when input is focused or filled */
+.input-box input:focus + label,
+.input-box input:valid + label {
+    top: -8px;
+    font-size: 12px;
+    color: #667eea;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+/* Forgot password link */
+.signup-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #667eea;
+    text-decoration: none;
+}
+
+.signup-text a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* Change password link below input */
+.changepass-text {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #667eea;
+}
+
+.changepass-text a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.changepass-text a:hover {
+    text-decoration: underline;
+}
